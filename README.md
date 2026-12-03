@@ -1,412 +1,284 @@
-# 🧠 Core Skills & Technology Stack
 
-My engineering work spans the full lifecycle of **AI-powered SaaS systems**, from frontend product development and backend architecture to databases, RAG, agentic AI, realtime infrastructure, testing, and deployment.
+<h1 align="center">Md. Shakhawat Hossain</h1>
 
-## 🚀 Core Expertise
+<h3 align="center">
+Software Engineering | Full-Stack Development | Applied AI
+</h3>
 
----
-
-## 🤖 AI, LLM & Agent Engineering
-
-* Large Language Models
-* LLM Application Engineering
-* AI Agents
-* Agentic Workflows
-* Retrieval-Augmented Generation
-* Knowledge Retrieval
-* Tool Execution
-* Human Approval Workflows
-* Agent Memory
-* Embedding Pipelines
-* Vector Search
-* Prompt Engineering
-* Context Engineering
-* Provider-Based LLM Integration
-* Local LLM Deployment
-* AI Evaluation Workflows
-* Knowledge-Grounded AI Systems
-
-### Frameworks & Providers
+<p align="center">
+  <a href="https://github.com/shakhawwat">
+    <img src="https://img.shields.io/badge/GitHub-shakhawwat-181717?style=flat-square&logo=github" />
+  </a>
+  <a href="mailto:shakowathhh@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Internship-2EA44F?style=flat-square" />
+</p>
 
 ---
 
-# 💻 Full-Stack AI SaaS Engineering
+## Professional Overview
 
-## Frontend Engineering
+Aspiring Software Engineer with hands-on experience in full-stack
+development, backend systems, REST APIs, database management,
+and AI-powered applications.
 
-### Technologies
+Focused on developing maintainable software, solving real-world
+problems, and strengthening core software engineering principles.
 
-* **Next.js 16**
-* **React 19**
-* **TypeScript**
-* **Tailwind CSS v4**
-* Responsive SaaS interfaces
-* Enterprise dashboards
-* Customer portals
-* Staff operations consoles
-* Platform administration interfaces
-
-### Frontend Architecture
-
-* TanStack React Query
-* React Hook Form
-* Zod
-* Recharts
-* Lucide Icons
-* Firebase Authentication
-* Component-driven architecture
-* API-integrated frontend systems
-* Responsive UI engineering
+Currently pursuing a bachelor's degree at Bangladesh University
+of Business and Technology (BUBT).
 
 ---
 
-# ⚙️ Backend Engineering
+## Technical Skills
 
-### Technologies
+### Programming Languages
 
-* **Python**
-* **FastAPI**
-* REST APIs
-* OpenAPI
-* Async backend workflows
-* Service-oriented application design
-* Multi-tenant backend architecture
-* Role-Based Access Control
-* Tenant / workspace isolation
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+
+### Computer Science Fundamentals
+
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms (DSA)
+- Database Management Systems (DBMS)
+- Programming Fundamentals
+- Problem-Solving and Debugging
+
+### Frontend Development
+
+![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+- Component-Based Development
+- Responsive Web Design
+- API Integration
+- State Management
+- Administrative Dashboards
+
+### Backend Development
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+- REST API Development
+- CRUD Operations
+- Authentication and Authorization
+- Middleware
+- Input Validation
+- Business Logic Implementation
+- Third-Party API Integration
+
+### Database Technologies
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+- Relational and Document Databases
+- Database Design
+- SQL Queries
+- Data Modeling
+- Database Relationships
+
+### Mobile Development
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+### DevOps and Infrastructure
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
+- Version Control
+- Application Containerization
+- Environment Configuration
+- Reverse Proxy
+- Application Deployment
+
+### AI and Automation
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
+- Workflow Automation
+- AI API Integration
 
 ---
 
-# 🗄️ Database & Data Infrastructure
-
-### Technologies
-
-* PostgreSQL
-* SQLAlchemy
-* pgvector
-* Redis
-* Alembic
-* Vector embeddings
-* Relational data modeling
-* Database migrations
-* Cache infrastructure
-* Tenant-aware data architecture
-
-### Vector & Knowledge Infrastructure
+## Software Architecture
 
 ```text
-Documents
-    ↓
-Ingestion
-    ↓
-Chunking
-    ↓
-Embedding Generation
-    ↓
-PostgreSQL + pgvector
-    ↓
-Similarity Search
-    ↓
-Knowledge Retrieval
-    ↓
-LLM / AI Agent
+                  CLIENT / USER
+                        |
+                        v
+                NGINX / WEB SERVER
+                        |
+                        v
+              FRONTEND APPLICATION
+              React.js / Next.js
+                        |
+                    REST API
+                        |
+                        v
+              BACKEND APPLICATION
+          Node.js / Express.js / FastAPI
+                        |
+              +---------+---------+
+              |                   |
+              v                   v
+       BUSINESS LOGIC       AUTHENTICATION
+              |                   |
+              +---------+---------+
+                        |
+                        v
+                    DATABASE
+              MongoDB / PostgreSQL
 ```
 
 ---
 
-# 🔎 Retrieval-Augmented Generation
+## Engineering Practices
 
-My RAG engineering experience includes:
+| Area | Practices |
+|------|-----------|
+| Programming | Modular and reusable code |
+| Frontend | Component-based development |
+| Backend | RESTful APIs and business logic |
+| Database | Data modeling and CRUD operations |
+| Security | Authentication and authorization |
+| Testing | Debugging, API and integration testing |
+| Version Control | Git, branching and repository management |
+| Deployment | Docker, Linux and Nginx |
 
-* Document ingestion
-* Text preprocessing
-* Chunking pipelines
-* Embedding generation
-* Vector storage
-* pgvector indexing
-* Similarity retrieval
-* Context construction
-* Knowledge grounding
-* Agent-integrated retrieval
-* Tenant-aware knowledge bases
+---
+
+## Selected Projects
+
+### Bostrobilash
+
+**Full-Stack E-Commerce Platform**
+
+An e-commerce application with product management, inventory
+tracking, order processing, and an administrative dashboard.
+
+**Technology Stack:** React.js, Node.js, Express.js, MongoDB
+
+[Live Application](https://bostrobilash.online) |
+[Source Code](https://github.com/shakhawwat/bostrobilash)
+
+---
+
+### AI-Powered CRM
+
+**Customer Relationship Management System**
+
+A business application for customer management, operational
+workflows, and intelligent automation.
+
+[Live Application](https://crm.mslitontraders.com/)
+
+---
+
+### TechyHR One
+
+**Enterprise Management and Customer Support Platform**
+
+An enterprise application designed for HR management,
+automated customer support, API integration, and
+administrative operations.
+
+**Technology Stack:** React.js, Python, FastAPI, PostgreSQL, Docker
+
+[Source Code](https://github.com/shakhawwat/TechyHR-One)
+
+---
+
+### techyBiz
+
+**Business Management System**
+
+A business management platform supporting accounting,
+point-of-sale operations, inventory management, and invoicing.
+
+**Technology Stack:** React.js, Flutter, Node.js, MongoDB
+
+[Source Code](https://github.com/shakhawwat/techyBiz)
+
+---
+
+### techTally
+
+**Digital Accounting Application**
+
+An offline-first accounting application for managing
+business transactions and digital ledgers.
+
+**Technology Stack:** Flutter, Node.js, MongoDB
+
+[Source Code](https://github.com/shakhawwat/techTally)
+
+---
+
+## Currently Learning
+
+- JavaScript and TypeScript Fundamentals
+- NestJS
+- Data Structures and Algorithms
+- Software Design Principles
+- Software Testing
+- Backend Architecture
+
+---
+
+## Primary Technology Stack
 
 ```text
-User Query
-     ↓
-AI Agent
-     ↓
-Knowledge Retriever
-     ↓
-pgvector
-     ↓
-Relevant Context
-     ↓
-LLM
-     ↓
-Grounded Response
+Languages       : JavaScript, Python, SQL
+Frontend        : React.js, Next.js, Tailwind CSS
+Backend         : Node.js, Express.js, FastAPI
+Database        : MongoDB, PostgreSQL, SQLite
+Mobile          : Flutter, Dart
+Infrastructure  : Docker, Nginx, Linux
+Version Control : Git, GitHub
+AI Engineering  : LLMs, RAG, LangChain, Ollama
 ```
 
 ---
 
-# 🔐 Authentication & Security Architecture
+## Professional Interests
 
-### Frontend
-
-* Firebase Authentication
-
-### Backend
-
-* JWT
-* Firebase Admin
-* Argon2 password infrastructure
-* Role-Based Access Control
-* Multi-tenant authorization
-* Workspace isolation
-* Protected REST APIs
-
-```text
-User
- ↓
-Firebase Authentication
- ↓
-Frontend Session
- ↓
-FastAPI
- ↓
-JWT / Firebase Admin Verification
- ↓
-RBAC
- ↓
-Tenant / Workspace Authorization
- ↓
-Protected Resources
-```
+- Software Engineering
+- Full-Stack Development
+- Backend Engineering
+- Database Systems
+- Software Architecture
+- AI Application Development
 
 ---
 
-# ⚡ Realtime Systems
+## Contact
 
-* Server-Sent Events
-* Redis-backed realtime patterns
-* Streaming AI responses
-* Live ticket / workflow updates
-* Event-driven frontend updates
-* Background operational state synchronization
+- Email: [shakowathhh@gmail.com](mailto:shakowathhh@gmail.com)
+- GitHub: [github.com/shakhawwat](https://github.com/shakhawwat)
+- Location: Dhaka, Bangladesh
 
 ---
 
-# 🧪 Testing & Quality Engineering
-
-### Frontend Testing
-
-* Vitest
-* React Testing Library
-* MSW-style API mocking
-* Component testing
-* Integration testing
-
-### End-to-End Testing
-
-* Playwright
-* Browser automation
-* User-flow testing
-* Authentication-flow testing
-* Responsive UI validation
-
-### Backend
-
-* Python backend testing
-* API testing
-* Integration testing
-* Business workflow validation
-
----
-
-# 🐳 DevOps & Deployment
-
-### Technologies
-
-* Docker
-* Docker Compose
-* Nginx
-* Linux
-* Git
-* GitHub
-* Bash
-* Environment configuration
-* Containerized services
-* Reverse proxy configuration
-* Production deployment workflows
-
----
-
-# 🔌 Integrations
-
-I have experience working with application architectures integrating:
-
-* Shopify
-* Web Chat
-* Email
-* Firebase
-* External LLM providers
-* Groq
-* Ollama
-* REST APIs
-* AI tools and services
-
----
-
-# 🏢 SaaS Architecture
-
-A major area of my engineering experience is developing **multi-tenant SaaS applications with integrated AI capabilities**.
-
-### Architecture & Product Capabilities
-
-* Multi-tenant SaaS
-* Role-Based Access Control
-* Workspace isolation
-* Tenant isolation
-* Customer portals
-* Staff operations consoles
-* AI-assisted operations
-* AI approval workflows
-* Human-in-the-loop AI
-* Evaluation systems
-* Workforce management
-* SLA management
-* Queue management
-* Platform administration
-* Knowledge management
-* AI-powered ticket workflows
-
----
-
-# 🧩 Representative Full-Stack Architecture
-
-```text
-                         ┌──────────────────────────┐
-                         │         CLIENTS          │
-                         │                          │
-                         │ Customer Portal          │
-                         │ Staff Operations         │
-                         │ Platform Admin           │
-                         └────────────┬─────────────┘
-                                      │
-                                      ▼
-                    ┌─────────────────────────────────┐
-                    │          NEXT.JS 16             │
-                    │ React 19 + TypeScript           │
-                    │ Tailwind CSS v4                 │
-                    │ TanStack React Query            │
-                    │ React Hook Form + Zod           │
-                    │ Recharts + Lucide               │
-                    │ Firebase Authentication         │
-                    └───────────────┬─────────────────┘
-                                    │
-                              REST / SSE
-                                    │
-                                    ▼
-                    ┌─────────────────────────────────┐
-                    │            FASTAPI              │
-                    │ Python                          │
-                    │ REST / OpenAPI                  │
-                    │ Authentication / RBAC           │
-                    │ Multi-Tenant Services           │
-                    │ Business Workflows              │
-                    └───────┬─────────┬───────────────┘
-                            │         │
-              ┌─────────────┘         └──────────────┐
-              ▼                                      ▼
-┌──────────────────────────┐          ┌──────────────────────────┐
-│ PostgreSQL               │          │ Redis                    │
-│ SQLAlchemy               │          │ Cache                    │
-│ Alembic                  │          │ Realtime Infrastructure  │
-│ pgvector                 │          │ Event Patterns           │
-└────────────┬─────────────┘          └──────────────────────────┘
-             │
-             ▼
-┌────────────────────────────────────────────────────────────────┐
-│                    AI / AGENT LAYER                            │
-│                                                                │
-│ LangChain / LangGraph-style Workflows                          │
-│ Tool Execution                                                 │
-│ Human Approval                                                 │
-│ Agent Memory                                                   │
-│ Knowledge Retrieval                                            │
-│ Evaluation                                                     │
-│ Provider-Based LLM Services                                    │
-└───────────────────────┬────────────────────────────────────────┘
-                        │
-            ┌───────────┴───────────┐
-            ▼                       ▼
-       ┌─────────┐              ┌─────────┐
-       │  Groq   │              │ Ollama  │
-       └─────────┘              └─────────┘
-```
-
----
-
-# 🧰 Technology Stack
-
-| CategoryTechnologies   |                                                      |
-| ---------------------- | ---------------------------------------------------- |
-| **Frontend**           | Next.js 16, React 19, TypeScript, Tailwind CSS v4    |
-| **State / Data**       | TanStack React Query                                 |
-| **Forms & Validation** | React Hook Form, Zod                                 |
-| **Visualization**      | Recharts                                             |
-| **UI Icons**           | Lucide                                               |
-| **Frontend Auth**      | Firebase                                             |
-| **Backend**            | Python, FastAPI                                      |
-| **API**                | REST, OpenAPI                                        |
-| **ORM**                | SQLAlchemy                                           |
-| **Database**           | PostgreSQL                                           |
-| **Vector Database**    | pgvector                                             |
-| **Caching / Realtime** | Redis                                                |
-| **Migrations**         | Alembic                                              |
-| **Backend Auth**       | JWT, Firebase Admin, Argon2                          |
-| **AI / Agents**        | LangChain, LangGraph-style workflows                 |
-| **RAG**                | Ingestion, chunking, embeddings, pgvector retrieval  |
-| **LLM Providers**      | Groq, Ollama                                         |
-| **Realtime**           | Server-Sent Events, Redis-backed patterns            |
-| **Frontend Testing**   | Vitest, React Testing Library, MSW-style testing     |
-| **E2E Testing**        | Playwright                                           |
-| **Deployment**         | Docker, Docker Compose, Nginx                        |
-| **Integrations**       | Shopify, Web Chat, Email, Firebase, LLM APIs         |
-| **Architecture**       | Multi-Tenant SaaS, RBAC, Tenant Isolation, AI Agents |
-
----
-
-# ⭐ Primary Engineering Stack
-
-### Next.js + FastAPI + PostgreSQL / pgvector + Redis + Firebase + Docker
-
----
-
-# 📚 Publications
-
-## 1. TransNet: Deep Attentional Hybrid Transformer for Arabic Posts Classification
-
-**IEEE Access, 2024**
-
----
-
-## 2. EmoNet: Deep Attentional Recurrent CNN for X (formerly Twitter) Emotion Classification
-
-**IEEE Access, 2025**
-
----
-
-## 3. Fusing Transformer-XL with Bi-Directional Recurrent Networks for Cyberbullying Detection
-
-**PeerJ Computer Science, Volume 11, e2940, 2025**
-
----
-
-# 🏆 Awards & Achievements
-
-| Achievement                        | Competition / Organization                            | Level                               |
-| ---------------------------------- | ----------------------------------------------------- | ----------------------------------- |
-| 🥇 **Gold Medalist**               | World Invention Competition and Exhibition (**WICE**) | International                       |
-| 🥇 **Gold Medalist**               | International Science and Invention Fair (**ISIF**)   | National Level                      |
-| 🥉 **Bronze Medalist**             | International Science and Invention Fair (**ISIF**)   | International Level                 |
-| 🏅 **International Special Award** | Indonesian Young Scientist Association (**IYSA**)     | International                       |
-| 🏆 **Champion**                    | **IEEE BECITHCON 2025**                               | Technology & Innovation Competition |
+<p align="center">
+  Open to Software Engineering Internship Opportunities
+</p>
