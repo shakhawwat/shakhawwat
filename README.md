@@ -190,7 +190,7 @@ tracking, order processing, and an administrative dashboard.
 A business application for customer management, operational
 workflows, and intelligent automation.
 
-[Live Application](https://crm.mslitontraders.com/)
+[Live Application](https://erp.mslitontraders.com/)
 
 ---
 
