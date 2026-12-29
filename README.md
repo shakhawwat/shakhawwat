@@ -1,88 +1,65 @@
-<div align="center">
-
-<sub>PROFILE ARCHITECTURE / AI ENGINEERING / RESEARCH</sub>
-
-# Md. Shakhawat Hossain
-
-### AI Engineer at SupGent · Agentic AI · LLM Engineering · Applied AI Research
-
-<p>
-I build production AI systems, research intelligent models, and turn complex ideas
-into useful software products.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=Md.%20Shakhawat%20Hossain&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20at%20SupGent%20%7C%20Agentic%20AI%20%7C%20Applied%20AI%20Research&descSize=17&descAlignY=65&color=0:06B6D4,50:6366F1,100:A855F7&animation=fadeIn" />
 </p>
 
-<p>
-<a href="https://github.com/shakhawwat">
-<img src="https://img.shields.io/badge/GitHub-shakhawwat-111827?style=for-the-badge&logo=github" />
-</a>
-<a href="https://bd.linkedin.com/in/md-shakhawat-hossain-ai">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en">
-<img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
-</a>
-<a href="https://shakhawwat.github.io/shakhawat/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="mailto:shakowathhh@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=760&lines=Building+production-ready+AI+systems;Agentic+AI+%7C+LLMs+%7C+RAG+%7C+NLP;From+research+ideas+to+real-world+products" />
+  </a>
 </p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/shakhawwat"><img src="https://img.shields.io/badge/GitHub-shakhawwat-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://bd.linkedin.com/in/md-shakhawat-hossain-ai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+  <a href="https://shakhawwat.github.io/shakhawat/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:shakowathhh@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 👋 About Me
+
+I am an AI Engineer at **SupGent** building practical AI systems for customer support, automation, and real business workflows.
+
+My work combines:
+
+- Agentic AI and LLM applications
+- Retrieval-Augmented Generation
+- NLP and multimodal AI
+- FastAPI backend services
+- Full-stack product engineering
+- Applied AI research
+
+</td>
+<td width="50%" valign="top">
+
+## 🎯 Current Focus
+
+- LangGraph agent workflows
+- LangChain tool use
+- PostgreSQL and pgvector RAG
+- Human-in-the-loop AI
+- LLM API integrations
+- AI evaluation and reliability
+- Production-ready AI infrastructure
+- Research-driven model development
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Profile Architecture Map
+## 💼 Current Role — SupGent
 
-This map represents my professional profile: identity, role, work, research, skills, projects, recognition, education, and contact.
+### AI Engineer · February 2026 – Present
 
-~~~mermaid
-flowchart TD
-    PROFILE["Md. Shakhawat Hossain<br/>AI Engineer & Researcher"]
-
-    PROFILE --> IDENTITY["Professional Identity"]
-    PROFILE --> ROLE["Current Role"]
-    PROFILE --> WORK["Selected Work"]
-    PROFILE --> RESEARCH["Research Profile"]
-    PROFILE --> SKILLS["Technical Capabilities"]
-    PROFILE --> RECOGNITION["Recognition"]
-    PROFILE --> EDUCATION["Education"]
-    PROFILE --> CONTACT["Contact"]
-
-    IDENTITY --> ID1["Agentic AI<br/>LLM Engineering<br/>Applied Research"]
-    ROLE --> R1["AI Engineer<br/>SupGent"]
-    WORK --> W1["AI Platforms<br/>Business Systems<br/>Mobile Applications"]
-    RESEARCH --> RS1["NLP<br/>Transformers<br/>Published Research"]
-    SKILLS --> S1["Python<br/>FastAPI<br/>LangGraph<br/>PostgreSQL"]
-    RECOGNITION --> A1["International Awards<br/>National Champions"]
-    EDUCATION --> E1["Computer Science<br/>BUBT"]
-    CONTACT --> C1["GitHub<br/>LinkedIn<br/>Google Scholar<br/>Portfolio"]
-~~~
-
----
-
-## NODE 01 / Professional Identity
-
-I build AI-powered systems that are useful, measurable, and ready for real users.
-
-My work connects:
-
-| Focus | Description |
-|---|---|
-| Agentic AI | LLM agents, workflow orchestration, tool use and human-in-the-loop systems |
-| AI Engineering | RAG pipelines, AI backends, REST APIs and production infrastructure |
-| Applied Research | NLP, transformers, emotion classification and multimodal learning |
-| Product Engineering | Full-stack applications, business platforms and workflow automation |
-| Research Discipline | Strong baselines, careful validation, evaluation and failure analysis |
-
-## NODE 02 / Current Role
-
-### AI Engineer — SupGent
-
-**February 2026 – Present · Dhaka, Bangladesh**
-
-I build the AI systems behind a customer-support platform.
+I build the AI behind a customer-support platform.
 
 - Build agentic workflows with LangGraph and LangChain.
 - Develop intent routing, knowledge retrieval and automated resolution.
@@ -93,117 +70,106 @@ I build the AI systems behind a customer-support platform.
 - Integrate LLM APIs, tools, REST APIs and business logic.
 - Evaluate AI workflows for quality, latency, safety and reliability.
 
-## NODE 03 / Technical Capabilities
+<p>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-0EA5E9?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/pgvector-7C3AED?style=flat-square" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+</p>
+
+---
+
+## 🧠 What I Build
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### AI and LLMs
-
-- PyTorch
-- TensorFlow
-- Transformers
-- Hugging Face
-- LangChain
-- LangGraph
-- RAG
-- Embeddings
-- Vector Search
-- Ollama
-- NLP
-- Computer Vision
-- Multimodal AI
-
+<td align="center" width="25%">
+<h3>🤖 Agentic AI</h3>
+LLM agents<br>
+Tool calling<br>
+LangGraph workflows<br>
+Human-in-the-loop
 </td>
-<td width="33%" valign="top">
-
-### Backend and Data
-
-- Python
-- TypeScript
-- JavaScript
-- FastAPI
-- NestJS
-- Node.js
-- REST APIs
-- PostgreSQL
-- pgvector
-- MongoDB
-- Redis
-- SQLAlchemy
-- Prisma
-- Alembic
-
+<td align="center" width="25%">
+<h3>🔎 RAG Systems</h3>
+Knowledge retrieval<br>
+Embeddings<br>
+Vector search<br>
+Grounded generation
 </td>
-<td width="33%" valign="top">
-
-### Product and Infrastructure
-
-- React
-- Next.js
-- Tailwind CSS
-- Docker
-- Nginx
-- Cloudflare
-- Linux
-- Git
-- GitHub
-- Firebase
-- Shopify
-- Meta APIs
-- Pathao
-- SSLCommerz
-
+<td align="center" width="25%">
+<h3>🧩 AI Backends</h3>
+FastAPI services<br>
+REST APIs<br>
+Redis infrastructure<br>
+LLM integrations
+</td>
+<td align="center" width="25%">
+<h3>🔬 AI Research</h3>
+NLP<br>
+Transformers<br>
+Multimodal AI<br>
+Model evaluation
 </td>
 </tr>
 </table>
+
+---
+
+## 🛠️ Technology Stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,postgres,redis,docker,ts,react,nextjs,nodejs,mongodb,git,linux&perline=7" />
 </p>
 
-## NODE 04 / Selected Work
+### AI / Machine Learning
 
-<table>
-<tr>
-<th>Project</th>
-<th>Professional contribution</th>
-<th>Area</th>
-</tr>
-<tr>
-<td><strong>SupGent</strong></td>
-<td>Customer-support AI, agent workflows, knowledge retrieval and human escalation</td>
-<td>Agentic AI</td>
-</tr>
-<tr>
-<td><a href="https://github.com/shakhawwat/TechyHR-One"><strong>TechyHR One</strong></a></td>
-<td>AI-powered HRMS and automated customer-support platform</td>
-<td>Enterprise AI</td>
-</tr>
-<tr>
-<td><a href="https://github.com/shakhawwat/bostrobilash"><strong>Bostrobilash</strong></a></td>
-<td>E-commerce platform with products, inventory, orders and administration</td>
-<td>Full-Stack Product</td>
-</tr>
-<tr>
-<td><a href="https://github.com/shakhawwat/fullstack-crm-erp"><strong>Full-Stack CRM ERP</strong></a></td>
-<td>CRM, business operations and workflow automation platform</td>
-<td>Business Systems</td>
-</tr>
-<tr>
-<td><a href="https://github.com/shakhawwat/techyBiz"><strong>techyBiz</strong></a></td>
-<td>Accounting, POS, inventory and invoicing platform</td>
-<td>Business Software</td>
-</tr>
-<tr>
-<td><a href="https://github.com/shakhawwat/techyTally"><strong>techTally</strong></a></td>
-<td>Offline-first digital accounting and ledger application</td>
-<td>Mobile Application</td>
-</tr>
-</table>
+<p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+</p>
 
-## NODE 05 / Research Profile
+### Backend / Data / Infrastructure
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
+
+### Integrations
+
+Firebase · Shopify · Meta APIs · Pathao · SSLCommerz · Third-party REST APIs
+
+---
+
+## 🚀 Selected Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **SupGent** | AI customer-support platform with agent workflows, RAG and human escalation | LangGraph, LangChain, FastAPI, PostgreSQL, Redis |
+| [**TechyHR One**](https://github.com/shakhawwat/TechyHR-One) | AI-powered HRMS and automated customer-support platform | React, FastAPI, PostgreSQL, Docker |
+| [**Bostrobilash**](https://github.com/shakhawwat/bostrobilash) | E-commerce platform with products, inventory, orders and administration | React, Node.js, Express, MongoDB |
+| [**Full-Stack CRM ERP**](https://github.com/shakhawwat/fullstack-crm-erp) | CRM, business operations and workflow automation platform | React, Node.js, MongoDB |
+| [**techyBiz**](https://github.com/shakhawwat/techyBiz) | Accounting, POS, inventory and invoicing platform | Flutter, Node.js, MongoDB |
+| [**techTally**](https://github.com/shakhawwat/techyTally) | Offline-first digital accounting and ledger application | Flutter, Node.js, MongoDB |
+
+---
+
+## 🔬 Research and Publications
 
 My research interests include NLP, transformer architectures, text classification, emotion classification, cyberbullying detection and multimodal learning.
 
@@ -213,30 +179,15 @@ My research interests include NLP, transformer architectures, text classificatio
 | [EmoNet: Deep Attentional Recurrent CNN for X Emotion Classification](https://doi.org/10.1109/ACCESS.2025.3545863) | IEEE Access |
 | [Fusing Transformer-XL with Bi-Directional Recurrent Networks for Cyberbullying Detection](https://doi.org/10.7717/peerj-cs.2940) | PeerJ Computer Science |
 
-Research profile: [Google Scholar](https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en)
+<p align="center">
+<a href="https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en">
+<img src="https://img.shields.io/badge/View%20all%20research-Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+</a>
+</p>
 
-## NODE 06 / Engineering Principles
+---
 
-<table>
-<tr>
-<td><strong>01 · Build with evidence</strong></td>
-<td>Use trusted knowledge, measurable results and clear system behavior.</td>
-</tr>
-<tr>
-<td><strong>02 · Keep humans in control</strong></td>
-<td>Escalate uncertain or sensitive cases instead of forcing automation.</td>
-</tr>
-<tr>
-<td><strong>03 · Research before assumptions</strong></td>
-<td>Establish baselines, validate data and investigate failure cases.</td>
-</tr>
-<tr>
-<td><strong>04 · Ship maintainable systems</strong></td>
-<td>Keep applications modular, observable, testable and deployable.</td>
-</tr>
-</table>
-
-## NODE 07 / Recognition
+## 🏆 Recognition
 
 - Gold Medal — World Invention Competition and Exhibition
 - Gold Medal — International Science and Invention Fair
@@ -247,7 +198,9 @@ Research profile: [Google Scholar](https://scholar.google.com/citations?user=NR0
 - Champion — BUBT Brainstorming Week
 - 2nd Runner-up — International Robo Tech Olympiad
 
-## NODE 08 / Education
+---
+
+## 🎓 Education
 
 **Bachelor of Engineering in Computer Science**
 
@@ -255,51 +208,25 @@ Bangladesh University of Business and Technology
 January 2023 – Expected January 2027  
 Dhaka, Bangladesh
 
-## NODE 09 / GitHub Activity
+---
+
+## 📊 GitHub Activity
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shakhawwat&show_icons=true&hide_border=true&theme=transparent&title_color=0891B2&icon_color=0891B2&text_color=64748B" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakhawwat&layout=compact&hide_border=true&theme=transparent&title_color=0891B2&text_color=64748B" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shakhawwat&show_icons=true&hide_border=true&theme=transparent&title_color=06B6D4&icon_color=7C3AED&text_color=64748B" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakhawwat&layout=compact&hide_border=true&theme=transparent&title_color=06B6D4&text_color=64748B" />
 </p>
-
-## NODE 10 / Contact
-
-<table>
-<tr>
-<td><strong>Email</strong></td>
-<td><a href="mailto:shakowathhh@gmail.com">shakowathhh@gmail.com</a></td>
-</tr>
-<tr>
-<td><strong>GitHub</strong></td>
-<td><a href="https://github.com/shakhawwat">github.com/shakhawwat</a></td>
-</tr>
-<tr>
-<td><strong>LinkedIn</strong></td>
-<td><a href="https://bd.linkedin.com/in/md-shakhawat-hossain-ai">Connect on LinkedIn</a></td>
-</tr>
-<tr>
-<td><strong>Google Scholar</strong></td>
-<td><a href="https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en">View publications</a></td>
-</tr>
-<tr>
-<td><strong>Portfolio</strong></td>
-<td><a href="https://shakhawwat.github.io/shakhawat/">Visit portfolio</a></td>
-</tr>
-</table>
 
 ---
 
-<div align="center">
-
-### Building intelligent systems from research to production.
-
-<a href="mailto:shakowathhh@gmail.com">
-<img src="https://img.shields.io/badge/Start%20a%20Conversation-Contact%20Me-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<p>
-Open to AI Engineer, Applied AI Engineer, Machine Learning Engineer,
-LLM Engineer and AI Research Engineer opportunities.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:06B6D4,50:6366F1,100:A855F7" />
 </p>
 
-</div>
+<h3 align="center">Building intelligent systems from research to production.</h3>
+
+<p align="center">
+<a href="mailto:shakowathhh@gmail.com">
+<img src="https://img.shields.io/badge/Contact%20Me-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
