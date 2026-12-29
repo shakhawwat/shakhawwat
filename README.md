@@ -1,31 +1,31 @@
 <div align="center">
 
-<sub>AI SYSTEMS · RESEARCH · PRODUCT ENGINEERING</sub>
+<sub>SYSTEM PROFILE / AI ARCHITECTURE / RESEARCH</sub>
 
 # Md. Shakhawat Hossain
 
-### AI Engineer at SupGent · Agentic AI · LLM Engineering
+### AI Engineer at SupGent · Agentic AI · LLM Engineering · Applied AI Research
 
 <p>
-I build production AI systems that connect intelligent agents,
-knowledge bases, backend services and real business workflows.
+I design and build production AI systems that connect intelligent agents,
+knowledge bases, backend services, and real business workflows.
 </p>
 
 <p>
 <a href="https://github.com/shakhawwat">
-<img src="https://img.shields.io/badge/GitHub-shakhawwat-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-shakhawwat-111827?style=for-the-badge&logo=github" />
 </a>
 <a href="https://bd.linkedin.com/in/md-shakhawat-hossain-ai">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 <a href="https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en">
-<img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+<img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
 </a>
 <a href="https://shakhawwat.github.io/shakhawat/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Architecture-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="mailto:shakowathhh@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 </p>
 
@@ -35,136 +35,190 @@ knowledge bases, backend services and real business workflows.
 
 <table>
 <tr>
-<td><strong>Current role</strong><br>AI Engineer at SupGent</td>
-<td><strong>Core focus</strong><br>Agentic AI · RAG · LLM Systems</td>
-<td><strong>Research</strong><br>NLP · Transformers · Multimodal AI</td>
-<td><strong>Location</strong><br>Dhaka, Bangladesh</td>
+<td><strong>ROLE</strong><br>AI Engineer · SupGent</td>
+<td><strong>SYSTEMS</strong><br>Agents · RAG · AI APIs</td>
+<td><strong>RESEARCH</strong><br>NLP · Transformers · Multimodal AI</td>
+<td><strong>BASE</strong><br>Dhaka, Bangladesh</td>
 </tr>
 </table>
 
-## About Me
+## 00 / System Identity
 
-I build AI-powered systems that are useful, measurable and ready for real users.
+I build AI systems that are useful, measurable, and ready for real users.
 
-My work sits at the intersection of:
+My engineering work covers:
 
 - Agentic AI and LLM application engineering
 - Retrieval-Augmented Generation and vector search
-- AI backend services and production infrastructure
-- NLP, computer vision and multimodal learning
+- FastAPI services and AI backend infrastructure
+- NLP, computer vision, and multimodal learning
+- Human-in-the-loop automation
+- Full-stack software and business platforms
 - Research-driven model evaluation
-- Full-stack software and business automation
 
-## Current Role · SupGent
-
-As an AI Engineer at SupGent, I work on the AI behind a customer-support platform.
-
-| System layer | What I build |
-|---|---|
-| Agent orchestration | LangGraph and LangChain workflows for routing, retrieval and resolution |
-| Knowledge layer | PostgreSQL and pgvector RAG pipelines grounded in company knowledge |
-| Human handoff | Approval, escalation, conversation context and AI summaries |
-| Backend layer | FastAPI services, Redis infrastructure and LLM API integrations |
-| Quality layer | AI evaluation for response quality, latency, safety and reliability |
-
-## Full AI Support Architecture
+## 01 / Architecture Overview
 
 ~~~mermaid
 flowchart TD
-    USER["Customer"] --> UI["Support Interface"]
-    UI --> API["FastAPI API"]
+    USER["Customer / Human Agent"] --> CHANNEL["Support Interface"]
+    CHANNEL --> API["FastAPI API Layer"]
 
-    subgraph ORCHESTRATION["Agent Orchestration"]
-        API --> AGENT["LangGraph Agent"]
-        AGENT --> ROUTER["Intent Router"]
-        ROUTER --> DECISION["Resolve or Escalate"]
-    end
+    API --> ORCH["LangGraph Orchestrator"]
+    ORCH --> ROUTER["Intent + Policy Router"]
 
-    subgraph KNOWLEDGE["Knowledge and Memory"]
-        AGENT --> RETRIEVAL["RAG Retrieval"]
-        RETRIEVAL --> VECTOR["PostgreSQL + pgvector"]
-        AGENT --> CACHE["Redis"]
-    end
+    ROUTER --> RETRIEVAL["RAG Retrieval"]
+    RETRIEVAL --> VECTOR["PostgreSQL + pgvector"]
 
-    AGENT --> LLM["LLM APIs"]
-    DECISION --> ANSWER["Automated Answer"]
-    DECISION --> HUMAN["Human Agent Handoff"]
-    HUMAN --> CONTEXT["Conversation Context + AI Summary"]
+    ORCH --> REDIS["Redis State + Cache"]
+    ORCH --> LLM["LLM Provider APIs"]
+    ORCH --> EVAL["Evaluation + Observability"]
+
+    ROUTER --> RESOLVE["Automated Resolution"]
+    ROUTER --> HANDOFF["Human Handoff"]
+    HANDOFF --> CONTEXT["Conversation Context + AI Summary"]
 ~~~
 
-## Engineering Focus
+## 02 / Current Production System
+
+### AI Engineer — SupGent
+
+I build the AI systems behind a customer-support platform.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<th>Layer</th>
+<th>Responsibilities</th>
+<th>Primary tools</th>
+</tr>
+<tr>
+<td><strong>Experience</strong></td>
+<td>Customer support interface and human-agent handoff</td>
+<td>Web applications · REST APIs</td>
+</tr>
+<tr>
+<td><strong>Orchestration</strong></td>
+<td>Intent routing, retrieval, tool use and resolution</td>
+<td>LangGraph · LangChain</td>
+</tr>
+<tr>
+<td><strong>Knowledge</strong></td>
+<td>Grounded answers from company-owned information</td>
+<td>PostgreSQL · pgvector · RAG</td>
+</tr>
+<tr>
+<td><strong>Services</strong></td>
+<td>AI APIs, workflow services and business logic</td>
+<td>Python · FastAPI · Redis</td>
+</tr>
+<tr>
+<td><strong>Governance</strong></td>
+<td>Approval, escalation, safety and quality checks</td>
+<td>Human-in-the-loop · Evaluation</td>
+</tr>
+</table>
 
-### Agentic AI
+## 03 / Layered Engineering Stack
 
-- LLM agents
-- LangGraph workflows
-- Tool calling
-- Human-in-the-loop
-- Intelligent routing
-- Agent evaluation
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</td>
-<td width="33%" valign="top">
+### AI / Intelligence Layer
 
-### AI Infrastructure
-
-- RAG pipelines
-- Embeddings
-- Vector search
-- FastAPI services
-- PostgreSQL and Redis
-- LLM integrations
-
-</td>
-<td width="33%" valign="top">
-
-### Applied Research
-
-- NLP
-- Transformers
-- Emotion classification
-- Text classification
+- Large Language Models
+- Agentic workflows
+- LangChain and LangGraph
+- Retrieval-Augmented Generation
+- Embeddings and vector search
+- NLP and transformer models
 - Computer vision
-- Multimodal learning
+- Multimodal AI
+- Ollama and model APIs
+
+</td>
+<td width="50%" valign="top">
+
+### Application / Service Layer
+
+- Python and TypeScript
+- FastAPI and NestJS
+- Node.js and Express.js
+- REST APIs
+- SQLAlchemy and Prisma
+- Authentication and authorization
+- Business logic
+- Third-party API integration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Data / Infrastructure Layer
+
+- PostgreSQL
+- pgvector
+- MongoDB
+- Redis
+- SQLite
+- Alembic
+- Docker
+- Linux
+- Nginx
+- Cloudflare
+
+</td>
+<td width="50%" valign="top">
+
+### Product / Integration Layer
+
+- React and Next.js
+- Tailwind CSS
+- Firebase
+- Shopify
+- Meta APIs
+- Pathao
+- SSLCommerz
+- Webhooks
+- Admin dashboards
+- Mobile applications
 
 </td>
 </tr>
 </table>
 
-## Technology Stack
+## 04 / Technology Map
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,postgres,redis,docker,ts,react,nextjs,nodejs,mongodb,git,linux&perline=7" />
 </p>
 
 <p align="center">
-<strong>AI/ML:</strong> Transformers · Hugging Face · LangChain · LangGraph · RAG · pgvector · Ollama
+<strong>AI/ML:</strong> PyTorch · TensorFlow · Transformers · Hugging Face · LangChain · LangGraph
 <br>
-<strong>Backend:</strong> FastAPI · NestJS · REST APIs · SQLAlchemy · Prisma · PostgreSQL · MongoDB · Redis
+<strong>Retrieval:</strong> RAG · Embeddings · Vector Search · pgvector · PostgreSQL
+<br>
+<strong>Backend:</strong> FastAPI · NestJS · Node.js · REST APIs · SQLAlchemy · Prisma
 <br>
 <strong>Frontend:</strong> React · Next.js · TypeScript · JavaScript · Tailwind CSS
 <br>
 <strong>Infrastructure:</strong> Docker · Nginx · Cloudflare · Linux · Git · GitHub
 </p>
 
-## Selected Systems
+## 05 / Selected System Portfolio
 
-| Project | What it does | Stack |
+| System | Architecture role | Technology base |
 |---|---|---|
-| **SupGent** | AI-powered customer-support and agent workflow platform | LangGraph, LangChain, RAG, FastAPI, PostgreSQL, Redis |
-| [**TechyHR One**](https://github.com/shakhawwat/TechyHR-One) | AI-powered HRMS and automated customer-support platform | React, FastAPI, PostgreSQL, Docker |
-| [**Bostrobilash**](https://github.com/shakhawwat/bostrobilash) | Full-stack e-commerce platform with inventory and order management | React, Node.js, Express, MongoDB |
-| [**Full-Stack CRM ERP**](https://github.com/shakhawwat/fullstack-crm-erp) | CRM, business operations and workflow automation | React, Node.js, MongoDB |
-| [**techyBiz**](https://github.com/shakhawwat/techyBiz) | Accounting, POS, inventory and invoicing platform | Flutter, Node.js, MongoDB |
-| [**techTally**](https://github.com/shakhawwat/techyTally) | Offline-first digital accounting application | Flutter, Node.js, MongoDB |
+| **SupGent** | AI customer-support, agent orchestration and human escalation | LangGraph · LangChain · RAG · FastAPI · PostgreSQL · Redis |
+| [**TechyHR One**](https://github.com/shakhawwat/TechyHR-One) | AI-powered HRMS and automated customer-support platform | React · FastAPI · PostgreSQL · Docker |
+| [**Bostrobilash**](https://github.com/shakhawwat/bostrobilash) | E-commerce, inventory and order-management platform | React · Node.js · Express · MongoDB |
+| [**Full-Stack CRM ERP**](https://github.com/shakhawwat/fullstack-crm-erp) | CRM, business operations and workflow automation | React · Node.js · MongoDB |
+| [**techyBiz**](https://github.com/shakhawwat/techyBiz) | Accounting, POS, inventory and invoicing system | Flutter · Node.js · MongoDB |
+| [**techTally**](https://github.com/shakhawwat/techyTally) | Offline-first digital accounting application | Flutter · Node.js · MongoDB |
 
-## Research and Publications
+## 06 / Research Architecture
 
-My research interests include NLP, transformer architectures, emotion classification, text classification and cyberbullying detection.
+My research focuses on NLP, transformer architectures, emotion classification, text classification, and cyberbullying detection.
 
 | Publication | Venue |
 |---|---|
@@ -174,45 +228,50 @@ My research interests include NLP, transformer architectures, emotion classifica
 
 Research profile: [Google Scholar](https://scholar.google.com/citations?user=NR0zlUsAAAAJ&hl=en)
 
-## Build Principles
+## 07 / Engineering Standards
 
 <table>
 <tr>
-<td>01</td>
-<td><strong>Ground the answer</strong><br>Use trusted knowledge before generating a response.</td>
+<td><strong>Grounded generation</strong></td>
+<td>Retrieve trusted knowledge before generating answers.</td>
 </tr>
 <tr>
-<td>02</td>
-<td><strong>Measure the model</strong><br>Evaluate quality, latency, safety and failure cases.</td>
+<td><strong>Human control</strong></td>
+<td>Escalate uncertain or sensitive cases to a human agent.</td>
 </tr>
 <tr>
-<td>03</td>
-<td><strong>Design the handoff</strong><br>Keep humans in control when automation is uncertain.</td>
+<td><strong>Measurable quality</strong></td>
+<td>Evaluate correctness, latency, safety, and failure cases.</td>
 </tr>
 <tr>
-<td>04</td>
-<td><strong>Ship reliable systems</strong><br>Keep the backend observable, testable and maintainable.</td>
+<td><strong>Modular systems</strong></td>
+<td>Separate orchestration, retrieval, services, data, and interfaces.</td>
+</tr>
+<tr>
+<td><strong>Research discipline</strong></td>
+<td>Use strong baselines, careful validation, and reproducible experiments.</td>
 </tr>
 </table>
 
-## Recognition
+## 08 / Recognition
 
 - Gold Medal — World Invention Competition and Exhibition
 - Gold Medal — International Science and Invention Fair
+- Bronze Medal — International Science and Invention Fair
 - International Special Award — Indonesian Young Scientist Association
 - Champion — IEEE BECITHCON
 - Champion — AUST Rover Challenge
 - Champion — BUBT Brainstorming Week
 - 2nd Runner-up — International Robo Tech Olympiad
 
-## GitHub Activity
+## 09 / GitHub Activity
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shakhawwat&show_icons=true&hide_border=true&theme=transparent&title_color=0EA5E9&icon_color=0EA5E9&text_color=64748B" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakhawwat&layout=compact&hide_border=true&theme=transparent&title_color=0EA5E9&text_color=64748B" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shakhawwat&show_icons=true&hide_border=true&theme=transparent&title_color=0891B2&icon_color=0891B2&text_color=64748B" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakhawwat&layout=compact&hide_border=true&theme=transparent&title_color=0891B2&text_color=64748B" />
 </p>
 
-## Education
+## 10 / Education
 
 **Bachelor of Engineering in Computer Science**  
 Bangladesh University of Business and Technology  
@@ -223,15 +282,15 @@ Dhaka, Bangladesh
 
 <div align="center">
 
-### Building intelligent systems for real-world problems.
+### Designing intelligent systems from model to production.
 
 <a href="mailto:shakowathhh@gmail.com">
-<img src="https://img.shields.io/badge/Discuss%20an%20AI%20Project-Contact%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Start%20a%20Conversation-Contact%20Me-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <p>
 Open to AI Engineer, Applied AI Engineer, Machine Learning Engineer,
-LLM Engineer and AI Research Engineer opportunities.
+LLM Engineer, and AI Research Engineer opportunities.
 </p>
 
 </div>
