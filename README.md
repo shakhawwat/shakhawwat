@@ -213,8 +213,16 @@ Dhaka, Bangladesh
 ## 📊 GitHub Activity
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shakhawwat&show_icons=true&hide_border=true&theme=transparent&title_color=06B6D4&icon_color=7C3AED&text_color=64748B" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakhawwat&layout=compact&hide_border=true&theme=transparent&title_color=06B6D4&text_color=64748B" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shakhawwat&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&title_color=22D3EE&icon_color=A855F7" />
+  <img height="170" src="https://streak-stats.demolab.com?user=shakhawwat&theme=tokyonight&hide_border=true&background=0D1117&ring=06B6D4&fire=A855F7&currStreakLabel=22D3EE" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shakhawwat&bg_color=0D1117&color=67E8F9&line=8B5CF6&point=F59E0B&area=true&hide_border=true" />
+</p>
+
+<p align="center">
+  <sub>Public contributions, repositories, languages and coding streaks.</sub>
 </p>
 
 ---
